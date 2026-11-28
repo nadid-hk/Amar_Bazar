@@ -45,11 +45,15 @@ INSTALLED_APPS = [
     'corsheaders',
 
     # AmarBazaar applications
-    'apps.accounts.apps.AccountsConfig',
+    'apps.shops.apps.ShopsConfig',
+    'apps.users.apps.UsersConfig',
     'apps.products.apps.ProductsConfig',
+    'apps.inventories.apps.InventoriesConfig',
     'apps.orders.apps.OrdersConfig',
     'apps.payments.apps.PaymentsConfig',
-    'apps.common.apps.CommonConfig',
+    'apps.credits.apps.CreditsConfig',
+    'apps.promotions.apps.PromotionsConfig',
+    'apps.conversations.apps.ConversationsConfig',
 ]
 CORS_ALLOWED_ORIGINS = [
     'http://localhost:5173',
